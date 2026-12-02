@@ -34,7 +34,6 @@ color: #920000;
 ul {
 	list-style-type: disc;
 	padding-left: 4%;
-
 }
 
 h1 {
@@ -208,6 +207,17 @@ html {
 
 .back-to-top:active {
   transform: translateY(0);
+}
+
+
+@media (max-width: 600px) {
+  ul {
+    padding-left: 40px;   /* двигает сами точки вправо */
+  }
+  li {
+    padding-left: 0;      /* убирает лишний отступ у текста пункта */
+    padding-right: 0;
+  }
 }
 
   </style>
